@@ -1,1 +1,6 @@
-Welcome to the send-to-sd wiki!
+[How to use](HowToUse)
+
+[FAQ](FAQ)
+
+[History](History)
+
